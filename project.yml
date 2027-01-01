@@ -1,0 +1,16 @@
+name: OnboardingKit
+options:
+  deploymentTarget: { iOS: "26.0" }
+targets:
+  OnboardingKit:
+    type: application
+    platform: iOS
+    sources: [Kit, Demo, Resources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.onboardingkit
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_VERSION: "5.0"
